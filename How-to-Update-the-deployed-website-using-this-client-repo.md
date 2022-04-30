@@ -1,5 +1,5 @@
 1. Open powershell (local)
-2. 2. ssh prelumensadmin@64.227.129.160
+2. ssh prelumensadmin@64.227.129.160
 3. type password (Admin123_)
 4. cd client
 5. pm2 kill
