@@ -4,4 +4,5 @@
 4. cd client
 5. pm2 kill
 6. sudo git pull
-7. pm2 start npm -- start
+7. sudo npm run build
+8. pm2 start npm -- start
